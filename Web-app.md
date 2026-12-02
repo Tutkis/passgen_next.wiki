@@ -16,7 +16,7 @@ on install and serves resources network-first with a cache fallback, so an
 update is picked up on the next visit and the app still opens with the network
 switched off.
 
-The cache name carries a version (`passgen-v3`); bumping it on release drops
+The cache name carries a version (`passgen-v4`); bumping it on release drops
 the old files on activation.
 
 ## Interface
