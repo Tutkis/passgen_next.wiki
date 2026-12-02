@@ -8,6 +8,8 @@ Both CLIs accept the same options and produce the same distribution.
 python passgen_cli.py -m ru -l 16 -n 5
 python passgen_cli.py -m zh -l 16 -n 5
 python passgen_cli.py -m random -l 20 --no-similar
+python passgen_cli.py -m words -w 6
+python passgen_cli.py -b 80 -m ru
 python passgen_cli.py -s 42 --bits
 ```
 
@@ -19,6 +21,8 @@ Requires Python 3.10+, standard library only.
 passgen -m ru -l 16 -n 5
 passgen -m zh -l 16 -n 5
 passgen -m random -l 20 --bits -s 7
+passgen -m words -w 6 -n 3
+passgen -b 90 -m words
 passgen --help --lang zh
 ```
 
@@ -31,9 +35,11 @@ Prebuilt static binaries (`passgen-windows-x86.exe`, `passgen-windows-x64.exe`,
 
 | Flag | Meaning |
 |---|---|
-| `-m, --mode <cv\|ru\|zh\|random>` | generation mode, default `cv` |
+| `-m, --mode <cv\|ru\|zh\|words\|random>` | generation mode, default `cv` |
 | `-l, --length <N>` | password length, default 15 |
 | `-n, --count <K>` | number of passwords |
+| `-w, --words <N>` | words in a passphrase, default 6 (`words` mode) |
+| `-b, --min-bits <B>` | fit length or word count to reach at least `B` bits |
 | `-c, --charset <CHARS>` | custom character set |
 | `--lower/--upper/--digits/--symbols` | group toggles, `--no-…` disables |
 | `--no-similar` | drop `0 O 1 l I` (and `l` from syllables) |
