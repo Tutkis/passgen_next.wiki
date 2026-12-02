@@ -5,9 +5,27 @@ The app lives on branch `main` and is published by GitHub Pages at
 
 ## Install
 
-Open the site and choose “Install app” / “Add to Home Screen”. The manifest
-declares standalone display, the horse icon and both maskable and regular
-variants.
+The site is a PWA; installing only adds an icon and a window without browser
+chrome, the generator itself runs in a normal tab too. The manifest declares
+standalone display, the horse icon and both maskable and regular variants, and
+the app shows an install icon in its own header whenever the browser reports
+that installation is possible.
+
+| Device | Browser | How to install |
+|---|---|---|
+| Windows | Chrome, Edge, Brave | install icon at the right of the address bar, or menu → *Cast, save and share* → *Install page as app* |
+| Windows | Firefox | not supported — use a Chromium browser or a plain tab |
+| macOS | Chrome, Edge, Brave | menu → *Cast, save and share* → *Install page as app…* |
+| macOS | Safari 17+ | *File* → *Add to Dock* |
+| Linux | Chrome, Chromium, Edge, Brave | install icon in the address bar, or menu → *Install passgen* |
+| Android | Chrome, Edge, Samsung Internet | menu → *Add to Home screen* → *Install*, or the install icon in the app header |
+| Android | Firefox | menu → *Add to Home screen* — a shortcut, it opens in the browser |
+| iPhone / iPad | Safari | *Share* → *Add to Home Screen* (iOS installs PWAs from Safari only) |
+| iPhone / iPad | Chrome, Firefox | not available on iOS |
+
+Settings live in `localStorage`, so every browser and profile keeps its own copy,
+and updates arrive by themselves: the next launch swaps in the new service
+worker cache.
 
 ## Offline
 
