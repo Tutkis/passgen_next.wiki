@@ -1,0 +1,1 @@
+[Web app](https://tutkis.github.io/passgen_next/) · [Python CLI](https://github.com/tutkis/passgen_next/tree/clip) · [Rust CLI](https://github.com/tutkis/passgen_next/tree/clir) · [Releases](https://github.com/tutkis/passgen_next/releases) · [MIT](https://github.com/tutkis/passgen_next/blob/main/LICENSE)
