@@ -17,7 +17,11 @@ Nothing is sent anywhere: no accounts, no analytics, no network requests.
 | `cv` | `QyfuKahuvoh~624` | consonant+vowel pairs, symbol, three digits; 1st character and 1–2 odd positions uppercase |
 | `ru` | `Tylyuwecopa!293` | Russian syllables in Latin letters («ка-ро-ве» → `karove`) |
 | `zh` | `Huofeijuanzh<004` | pinyin syllables («чжун-го» → `zhongguo`) |
+| `words` | `Slate-Dude-Clock-Bask-Tray-Wheat?928` | dictionary passphrase: 6 words, symbol, three digits; capitals on word starts |
 | `random` | `GVt:b./8]2-=zX<G>04Z` | N independent characters, at least one per enabled group |
+
+Any mode can be driven by a target strength: `-b 80` (CLI) or the “min bits”
+field (web) fits the length — or the word count — to reach it.
 
 ## Pages
 
